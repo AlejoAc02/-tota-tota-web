@@ -3,14 +3,13 @@ import { ArrowRight, CakeSlice, Cookie, Grid2X2, Sparkles } from "lucide-react";
 import "./productos.css";
 
 export const products = [
-  { slug: "torta-red-velvet", name: "Torta de Red Velvet", category: "Tortas", description: "Torta húmeda de Red Velvet, rellena y cubierta con frosting de queso Philadelphia.", image: null, tone: "rose" },
+  { slug: "torta-red-velvet", name: "Torta de Red Velvet", category: "Tortas", description: "Torta húmeda de Red Velvet, rellena y cubierta con frosting de queso Philadelphia.", image: "/images/products/torta-red-velvet.jpeg", tone: "rose" },
   { slug: "torta-de-chocolate", name: "Torta de chocolate", category: "Tortas", description: "Torta húmeda de chocolate con relleno de ganache y chips de chocolate en la parte superior.", image: "/images/products/torta-chocolate-chips.jpeg", tone: "bread" },
-  { slug: "torta-zanahoria-pina-nueces", name: "Torta de zanahoria con piña y nueces", category: "Tortas", description: "Torta húmeda de zanahoria con piña, nueces y almendras, rellena y cubierta con frosting de queso Philadelphia.", image: "/images/products/torta-zanahoria-frosting.jpeg", tone: "butter" },
+  { slug: "torta-zanahoria-pina-nueces", name: "Torta de zanahoria con piña y nueces", category: "Tortas", description: "Torta húmeda de zanahoria con piña, nueces y almendras, rellena y cubierta con frosting de queso Philadelphia.", image: "/images/products/torta-zanahoria-almendras.jpeg", tone: "butter" },
   { slug: "torta-choco-fit", name: "Torta Choco Fit", category: "Tortas fit", description: "Torta húmeda de chocolate con ganache de cacao al 58 %, harina de almendras y harina de arroz. Apta para diabéticos y endulzada con monk fruit.", image: "/images/products/torta-choco-fit-original.jpeg", tone: "sage", badge: "Apta para diabéticos" },
-  { slug: "torta-zanahoria-fit", name: "Torta de zanahoria Fit", category: "Tortas fit", description: "Torta húmeda de zanahoria con ganache de queso Kraft y yogurt griego, harina de almendras y harina de arroz.", image: "/images/products/torta-zanahoria-almendras.jpeg", tone: "sage" },
+  { slug: "torta-zanahoria-fit", name: "Torta de zanahoria Fit", category: "Tortas fit", description: "Torta húmeda de zanahoria con ganache de queso Kraft y yogurt griego, harina de almendras y harina de arroz.", image: "/images/products/torta-zanahoria-frosting.jpeg", tone: "sage" },
   { slug: "torta-zanahoria-sin-azucar", name: "Torta de zanahoria sin azúcar", category: "Tortas fit", description: "Torta de zanahoria con nueces, rellena de arequipe y frosting de queso Philadelphia sin azúcar. Endulzada con monk fruit y apta para diabéticos.", image: null, tone: "butter", badge: "Apta para diabéticos" },
-  { slug: "arequipe-monk-fruit", name: "Arequipe con monk fruit", category: "Especialidades", description: "Arequipe endulzado con monk fruit. Una opción deliciosa para disfrutar y compartir.", image: "/images/products/arequipe-monkfruit.png", tone: "peach" },
-  { slug: "arequipe-400g", name: "Arequipe para diabéticos · 400 g", category: "Especialidades", description: "Arequipe para diabéticos, presentado en frasco de 400 gramos.", image: "/images/products/arequipe-400g-original.jpeg", tone: "peach", badge: "400 g" },
+  { slug: "arequipe-monk-fruit", name: "Arequipe con monk fruit apto para diabéticos", category: "Especialidades", description: "Arequipe endulzado con monk fruit, apto para diabéticos y presentado en frasco de 400 gramos.", image: "/images/products/arequipe-400g-original.jpeg", tone: "peach", badge: "400 g" },
   { slug: "galletas-personalizadas", name: "Galletas personalizadas", category: "Galletas", description: "Galletas decoradas y personalizadas para ocasiones especiales.", image: "/images/products/galletas-personalizadas.jpeg", tone: "lavender" },
   { slug: "tortas-especiales", name: "Tortas especiales", category: "Especialidades", description: "Tortas personalizadas para celebrar tus momentos especiales.", image: "/images/products/torta-ktm.jpeg", tone: "rose" },
   { slug: "torta-tematica", name: "Tortas temáticas", category: "Especialidades", description: "Tortas decoradas con diseños personalizados para celebraciones.", image: "/images/products/torta-tematica.jpeg", tone: "rose" },
@@ -26,7 +25,6 @@ export const products = [
   { slug: "postres-en-vaso", name: "Postres en vaso", category: "Pequeños antojos", description: "Postres individuales en vaso. Consulta los sabores disponibles.", image: "/images/products/postres-vaso.jpeg", tone: "peach" },
   { slug: "mini-tortas", name: "Mini tortas", category: "Pequeños antojos", description: "Pequeñas tortas individuales horneadas en distintos sabores.", image: "/images/products/mini-tortas.jpeg", tone: "butter" },
   { slug: "paletas-decoradas", name: "Paletas decoradas", category: "Pequeños antojos", description: "Paletas dulces decoradas con motivos para compartir en celebraciones.", image: "/images/products/paletas-decoradas.jpeg", tone: "peach" },
-  { slug: "torta-de-almendras", name: "Torta decorada con almendras", category: "Tortas", description: "Torta cubierta con frosting y almendras fileteadas. Consulta por sabor y disponibilidad.", image: "/images/products/torta-almendras.jpeg", tone: "butter" },
 ];
 
 const filters = ["Todos", ...new Set(products.map(({ category }) => category))];
