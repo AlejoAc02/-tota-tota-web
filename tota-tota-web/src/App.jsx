@@ -26,7 +26,7 @@ const categories = [
 ];
 
 function Brand({ footer = false }) {
-  return <a className={`brand${footer ? " brand--footer" : " brand--header"}`} href="/" aria-label="Tota Tota, inicio"><img src={footer ? "/images/logo-footer.png" : "/images/logo-header.png"} alt="" /></a>;
+  return <a className={`brand${footer ? " brand--footer" : " brand--header"}`} href="/" aria-label="Tota Tota, inicio"><img src="/images/logo-tota.png" alt="" /></a>;
 }
 
 function Eyebrow({ children }) {
@@ -113,7 +113,7 @@ export default function App() {
             <p>Entre recetas, momentos en familia y el gusto por crear cosas que pudieran disfrutarse y compartirse, comenzó a tomar forma algo que iba mucho más allá de la pastelería.</p>
             <Button href="#contacto">Conoce nuestra historia</Button>
           </div>
-          <img className="story-seal" src="/images/logo-header.png" alt="Tota Tota" />
+          <img className="story-seal" src="/images/logo-tota.png" alt="Tota Tota" />
         </section>
 
         <section className="featured section-pad" id="productos">
